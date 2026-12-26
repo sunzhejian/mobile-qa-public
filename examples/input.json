@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "event": "launch",
+      "time_ms": 0
+    },
+    {
+      "event": "background",
+      "time_ms": 10
+    },
+    {
+      "event": "foreground",
+      "time_ms": 20
+    },
+    {
+      "event": "close",
+      "time_ms": 30
+    }
+  ]
+}
